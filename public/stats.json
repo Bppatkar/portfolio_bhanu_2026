@@ -16,8 +16,14 @@
     "easy": 100,
     "medium": 115,
     "hard": 16,
-    "ranking": 744094,
+    "ranking": 744436,
     "recentSubmissions": [
+      {
+        "title": "Unique Paths",
+        "statusDisplay": "Accepted",
+        "lang": "javascript",
+        "timestamp": "1796017062"
+      },
       {
         "title": "All Paths From Source to Target",
         "statusDisplay": "Accepted",
@@ -29,12 +35,6 @@
         "statusDisplay": "Accepted",
         "lang": "javascript",
         "timestamp": "1795869031"
-      },
-      {
-        "title": "Reconstruct Itinerary",
-        "statusDisplay": "Accepted",
-        "lang": "javascript",
-        "timestamp": "1795782401"
       }
     ],
     "totals": {
@@ -43,5 +43,5 @@
       "hard": 995
     }
   },
-  "lastUpdated": "2026-11-29T06:47:03.380Z"
+  "lastUpdated": "2026-11-30T07:29:57.544Z"
 }
