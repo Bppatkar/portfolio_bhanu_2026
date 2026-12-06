@@ -16,32 +16,32 @@
     "easy": 100,
     "medium": 115,
     "hard": 16,
-    "ranking": 746031,
+    "ranking": 746352,
     "recentSubmissions": [
       {
-        "title": "All Paths From Source to Target",
+        "title": "Coin Change II",
         "statusDisplay": "Accepted",
         "lang": "javascript",
-        "timestamp": "1796096032"
-      },
-      {
-        "title": "Find if Path Exists in Graph",
-        "statusDisplay": "Accepted",
-        "lang": "javascript",
-        "timestamp": "1796054521"
+        "timestamp": "1796483452"
       },
       {
         "title": "Unique Paths",
         "statusDisplay": "Accepted",
         "lang": "javascript",
-        "timestamp": "1796017062"
+        "timestamp": "1796483442"
+      },
+      {
+        "title": "All Paths From Source to Target",
+        "statusDisplay": "Accepted",
+        "lang": "javascript",
+        "timestamp": "1796096032"
       }
     ],
     "totals": {
-      "easy": 978,
-      "medium": 2155,
-      "hard": 996
+      "easy": 979,
+      "medium": 2160,
+      "hard": 998
     }
   },
-  "lastUpdated": "2026-12-05T07:01:48.622Z"
+  "lastUpdated": "2026-12-06T06:52:29.888Z"
 }
