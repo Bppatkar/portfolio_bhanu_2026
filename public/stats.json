@@ -16,32 +16,32 @@
     "easy": 100,
     "medium": 115,
     "hard": 16,
-    "ranking": 746754,
+    "ranking": 747078,
     "recentSubmissions": [
       {
-        "title": "Coin Change II",
+        "title": "House Robber",
         "statusDisplay": "Accepted",
         "lang": "javascript",
-        "timestamp": "1796483452"
+        "timestamp": "1796707066"
       },
       {
-        "title": "Unique Paths",
+        "title": "Reconstruct Itinerary",
         "statusDisplay": "Accepted",
         "lang": "javascript",
-        "timestamp": "1796483442"
+        "timestamp": "1796640806"
       },
       {
-        "title": "All Paths From Source to Target",
+        "title": "Decode Ways",
         "statusDisplay": "Accepted",
         "lang": "javascript",
-        "timestamp": "1796096032"
+        "timestamp": "1796635063"
       }
     ],
     "totals": {
       "easy": 979,
       "medium": 2160,
-      "hard": 998
+      "hard": 999
     }
   },
-  "lastUpdated": "2026-12-07T07:24:51.397Z"
+  "lastUpdated": "2026-12-08T10:33:15.959Z"
 }
